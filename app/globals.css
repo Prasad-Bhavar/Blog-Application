@@ -1,5 +1,67 @@
 @import "tailwindcss";
 
+:root {
+  --bg: #ffffff;
+  --text: #111827;
+  --hero-bg: #e5e7eb;
+  --footer-bg: #000000;
+  --footer-text: #ffffff;
+  --border: #000000;
+  --input-bg: #ffffff;
+  --input-text: #111827;
+  --btn-bg: #ffffff;
+  --btn-text: #111827;
+}
+
+html.dark {
+  --bg: #0f172a;
+  --text: #f8fafc;
+  --hero-bg: #1e293b;
+  --footer-bg: #020617;
+  --footer-text: #f8fafc;
+  --border: #f8fafc;
+  --input-bg: #1e293b;
+  --input-text: #f8fafc;
+  --btn-bg: #1e293b;
+  --btn-text: #f8fafc;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.theme-text {
+  color: var(--text);
+}
+
+.theme-hero-bg {
+  background: var(--hero-bg);
+}
+
+.theme-footer {
+  background: var(--footer-bg);
+  color: var(--footer-text);
+}
+
+.theme-cta,
+.theme-subscribe-form,
+.theme-toggle {
+  border-color: var(--border);
+}
+
+.theme-cta,
+.theme-toggle,
+.theme-subscribe-btn {
+  background: var(--btn-bg);
+  color: var(--btn-text);
+}
+
+.theme-input {
+  background: var(--input-bg);
+  color: var(--input-text);
+}
 
 .scrollbar-hide::-webkit-scrollbar{
   display: none;
